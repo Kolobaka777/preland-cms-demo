@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: white; color: #15241e; font: 15px/1.6 Inter, "Segoe UI", sans-serif; }
+body > .jodit-container { height: 100%; border: 0; border-radius: 0; }
+.jodit-container .jodit-workplace { flex: 1; min-height: 0; }
+.jodit-container .jodit-wysiwyg { overflow-wrap: anywhere; padding: 14px clamp(14px, 3vw, 24px); }
+.jodit-wysiwyg:focus-visible { outline: 2px solid #136b50; outline-offset: -2px; }
+.jodit-wysiwyg > :first-child { margin-top: 0; }
+.jodit-wysiwyg img { max-width: 100%; height: auto; }
+.jodit-wysiwyg a { color: #136b50; }
+.jodit-wysiwyg ::selection { background: #d3eee3; color: #15241e; }
