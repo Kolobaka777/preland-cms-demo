@@ -4,11 +4,29 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Preland Studio</title>
-  <script type="module" crossorigin src="./assets/index-C70cuXZ7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DwoemjZ_.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Вход в Preland Studio</title>
+  <link rel="stylesheet" href="./stand/access.css">
+  <script type="module" src="./stand/access.js"></script>
 </head>
 <body>
-  <div id="app"></div>
+  <main>
+    <h1>Preland Studio</h1>
+    <p>Откройте CMS, чтобы собрать страницу, запустить проверки и скачать ZIP.</p>
+    <form id="access" hidden>
+      <label for="code">Код доступа к стенду</label>
+      <input id="code" type="password" maxlength="160" autocomplete="off" spellcheck="false" required aria-describedby="access-status">
+      <p id="access-status" role="status">Вставьте код из приглашения.</p>
+      <button type="submit">Открыть CMS</button>
+    </form>
+    <p id="loading" role="status">Проверяем доступность стенда…</p>
+    <nav aria-label="Другие способы открыть CMS">
+      <a id="open" hidden rel="noreferrer">Уже вводили код? Открыть стенд</a>
+      <a href="./demo.html">Открыть ознакомительное демо</a>
+    </nav>
+    <noscript><p>Для входа в CMS требуется JavaScript.</p></noscript>
+  </main>
+
 </body>
 </html>
