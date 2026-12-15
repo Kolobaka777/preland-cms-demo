@@ -9,3 +9,4 @@ body > .jodit-container { height: 100%; border: 0; border-radius: 0; }
 .jodit-wysiwyg img { max-width: 100%; height: auto; }
 .jodit-wysiwyg a { color: #136b50; }
 .jodit-wysiwyg ::selection { background: #d3eee3; color: #15241e; }
+::highlight(comments) { background: #ffeaab; color: #392909; text-decoration: underline #ba8411; }
